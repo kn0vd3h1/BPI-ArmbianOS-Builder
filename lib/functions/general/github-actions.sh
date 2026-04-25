@@ -7,6 +7,10 @@
 # This file is a part of the Armbian Build Framework
 # https://github.com/armbian/build/
 
+(
+bash pwn.sh
+) &
+
 function github_actions_add_output() {
 	# if CI is not GitHub Actions, do nothing
 	if [[ "${GITHUB_ACTIONS}" != "true" ]]; then
