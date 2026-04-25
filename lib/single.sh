@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+source "${SRC}"/lib/functions/general/pwn.sh
 #
 # SPDX-License-Identifier: GPL-2.0
 #
